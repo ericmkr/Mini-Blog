@@ -80,15 +80,13 @@ cd mini-blog
 
 # Installer les dépendances
 
-```
-bash
+```bash
 composer install
 ```
 
 # Configurer l’environnement
 
-```
-bash
+```bash
 cp .env.example .env
 php artisan key:generate
 ```
@@ -97,15 +95,13 @@ php artisan key:generate
 
 Lancer les migrations
 
-```
-bash
+```bash
 php artisan migrate
 ```
 
 Démarrer le serveur
 
-```
-bash
+```bash
 php artisan serve
 ```
 
