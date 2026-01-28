@@ -74,7 +74,7 @@ routes/
 
 1. Cloner le projet
 ```bash
-git clone <url-du-repo>
+git clone https://github.com/ericmkr/Mini-Blog.git
 cd mini-blog
 ```
 
