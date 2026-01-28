@@ -55,13 +55,14 @@ Ce projet met l’accent sur la **structure MVC**, l’utilisation d’**Eloquen
 ## 📁 Structure du projet
 
 app/
-└── Models/Article.php
-└── Http/Controllers/ArticleController.php
+└── Models/Post.php
+└── Http/Controllers/PostController.php
 
 resources/
-└── views/articles/
+└── views/posts/
 ├── index.blade.php
 ├── show.blade.php
+├── edit.blade.php
 └── create.blade.php
 
 routes/
